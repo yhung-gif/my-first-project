@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A personal guide to a favorite hobby.">
+    <title>My Trail Journal | From Scratch</title>
+    <!-- This page uses only the custom stylesheet below; it does not load Bootstrap. -->
+    <link rel="stylesheet" href="css/fromscratch.css">
+</head>
+<body>
+    <header class="site-header" id="top">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="brand" href="fromscratch.html">My Trail Journal</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#resume">Résumé</a>
+                <a href="webapp.html">Play my Snake game</a>
+            </div>
+        </nav>
+
+        <div class="hero">
+            <p class="eyebrow">A personal guide to the outdoors</p>
+            <h1>Find your own trail</h1>
+            <p class="hero-copy">A place to share what you enjoy, what you are learning, and the places that inspire you.</p>
+            <a class="button-link" href="#start-here">Explore the page</a>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <section class="content-card intro-card" id="start-here">
+            <p class="eyebrow">A little about this page</p>
+            <h2>Why I enjoy hiking</h2>
+            <p>Hiking in the mountains and watching countless stars and beautiful sunrises are what make hiking so great for me! </p>
+            <p><a href="#favorite-trails">Jump to my favorite trail ideas ↓</a></p>
+        </section>
+
+        <section class="content-card image-card">
+            <div>
+                <p class="eyebrow">A view worth the climb</p>
+                <h2>Take a closer look</h2>
+                <p>Mountains in Taiwan are gorgeous. Moisture from the nearby forests creates a mystical atmosphere.</p>
+            </div>
+            <figure>
+                <img src="assets/img/Taiwan-Mountain.jpg" alt="Mountain landscape in Taiwan">
+                <figcaption>This photo was taken in the mountains of Taiwan.</figcaption>
+            </figure>
+        </section>
+
+        <section class="content-card" id="favorite-trails">
+            <p class="eyebrow">Plan a day outside</p>
+            <h2>My favorite trail ideas</h2>
+            <!-- Required HTML example: an unordered list nested inside an ordered list. -->
+            <ol class="trail-list">
+                <li>Choose a route
+                    <ul>
+                        <li>North Dawushan Trail </li>
+                        <li>Kuai-Gu Lodge & Xiduoli Cliff </li>
+                    </ul>
+                </li>
+                <li>Pack the basics
+                    <ul>
+                        <li>Water and a snack</li>
+                        <li>Comfortable shoes and weather-appropriate layers</li>
+                    </ul>
+                </li>
+                <li>Enjoy the journey and leave the area as you found it.</li>
+            </ol>
+        </section>
+
+        <section class="content-card media-card">
+            <p class="eyebrow">Watch</p>
+            <h2>A video I like</h2>
+            <div class="embed-frame">
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/UjNPZWbT2d8"
+                    title="YouTube video about my hobby"
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <section class="content-card media-card">
+            <p class="eyebrow">Explore the data</p>
+            <h2>An interactive Tableau visualization</h2>
+            <div class="tableau-frame">
+                <div class="tableauPlaceholder" id="viz1797295873686" style="position: relative">
+                    <noscript>
+                        <a href="https://public.tableau.com/views/RouteMapInteractive/SkyWestRouteNetwork">
+                            <img
+                                alt="SkyWest Route Network interactive visualization"
+                                src="https://public.tableau.com/static/images/Ro/RouteMapInteractive/SkyWestRouteNetwork/1_rss.png"
+                                style="border: none; width: 100%;">
+                        </a>
+                    </noscript>
+                    <object class="tableauViz" style="display: none;">
+                        <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
+                        <param name="embed_code_version" value="3">
+                        <param name="site_root" value="">
+                        <param name="name" value="RouteMapInteractive/SkyWestRouteNetwork">
+                        <param name="tabs" value="no">
+                        <param name="toolbar" value="yes">
+                        <param name="static_image" value="https://public.tableau.com/static/images/Ro/RouteMapInteractive/SkyWestRouteNetwork/1.png">
+                        <param name="animate_transition" value="yes">
+                        <param name="display_static_image" value="yes">
+                        <param name="display_spinner" value="yes">
+                        <param name="display_overlay" value="yes">
+                        <param name="display_count" value="yes">
+                        <param name="language" value="en-US">
+                    </object>
+                </div>
+                <script>
+                    const tableauContainer = document.getElementById("viz1797295873686");
+                    const tableauViz = tableauContainer.querySelector("object.tableauViz");
+                    const tableauWidth = tableauContainer.offsetWidth;
+                    tableauViz.style.width = "100%";
+                    tableauViz.style.height = (tableauWidth > 500
+                        ? tableauWidth * 0.75
+                        : tableauWidth * 1.77) + "px";
+
+                    const tableauScript = document.createElement("script");
+                    tableauScript.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+                    tableauViz.parentNode.insertBefore(tableauScript, tableauViz);
+                </script>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a href="#top">Back to top ↑</a>
+        <p>Made by Yang Hung · <a href="index.html">Return to the professional site</a></p>
+    </footer>
+</body>
+</html>
